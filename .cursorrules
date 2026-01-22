@@ -1,0 +1,40 @@
+# Cursor Rules for this project
+
+## Import Order
+
+Imports must be ordered as follows:
+1. Node.js built-in modules
+2. External npm packages
+3. Internal absolute imports
+4. Relative imports
+
+Add a blank line between each group.
+
+## Formatting
+
+- Use 2 spaces for indentation (not tabs)
+- Use single quotes for strings
+- Add trailing commas in multiline arrays/objects
+- No semicolons (rely on ASI)
+
+## React Patterns (if applicable)
+
+- Use functional components with hooks
+- Prefer `useMemo` and `useCallback` for expensive operations
+- Keep components under 150 lines
+- Extract custom hooks for reusable logic
+- Use React.memo for pure presentational components
+
+## Type Definitions
+
+- Prefer `type` over `interface` for simple types
+- Use `interface` for objects that may be extended
+- Export types from a central `types.ts` file per feature
+- Avoid `enum` - use const objects with `as const`
+
+## Async Code
+
+- Always handle promise rejections
+- Use `Promise.all` for parallel async operations
+- Add timeouts to external API calls
+- Implement retry logic for transient failures
