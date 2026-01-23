@@ -1,7 +1,7 @@
 {
-  "name": "rules-eval-full-docs",
+  "name": "payment-service",
   "version": "1.0.0",
-  "description": "Test repository for repo rules evaluation - full documentation",
+  "description": "Payment processing service",
   "main": "dist/index.js",
   "scripts": {
     "build": "tsc",
