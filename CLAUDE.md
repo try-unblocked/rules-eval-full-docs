@@ -37,3 +37,5 @@ This file provides guidance to Claude Code when working with this repository.
 - Validate all user inputs before processing
 - Use parameterized queries for database operations
 - Sanitize data before rendering in HTML contexts
+- Always use HTTPS for external API calls
+- Store secrets in environment variables, never hardcode them
